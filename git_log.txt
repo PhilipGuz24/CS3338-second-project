@@ -1,0 +1,36 @@
+commit 89c731ce5dd229a13c02cc963fb07202e2a6091b
+Merge: 9a22e38 6fe45e7
+Author: Philip <pguzma24@calstatela.edu>
+Date:   Tue Feb 3 13:23:36 2026 -0800
+
+    Resolved merge conflict between main and index-fix
+
+commit 6fe45e7fc8f881433da373bee21c4d12111191f5
+Author: Philip <pguzma24@calstatela.edu>
+Date:   Tue Feb 3 13:21:22 2026 -0800
+
+    Add favorite game div
+
+commit 9a22e383dd3c634cad1a73b73faf77ed5b2a98fc
+Author: Philip <pguzma24@calstatela.edu>
+Date:   Tue Feb 3 13:19:39 2026 -0800
+
+    Add favorite food div
+
+commit 842b9110063264aec079f1f631b028060b0fcbf8
+Author: Philip <pguzma24@calstatela.edu>
+Date:   Tue Feb 3 13:13:53 2026 -0800
+
+    Added README describing the respository
+
+commit 9d812b98b033a65954dc93ae93505215278a343a
+Author: Philip <pguzma24@calstatela.edu>
+Date:   Tue Feb 3 13:03:19 2026 -0800
+
+    Filled in missing info in index.html
+
+commit 1d2bfc0c7ca5c63bb12bd6add9fed720c852ae70
+Author: JValenzuela1 <74166160+JValenzuela1@users.noreply.github.com>
+Date:   Wed Aug 28 01:13:39 2024 -0700
+
+    Added index.html
